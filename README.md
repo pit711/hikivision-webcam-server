@@ -1,5 +1,8 @@
 # Hikvision Thermal Camera - MJPEG Stream Server
 
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-support-ff5e5b?logo=ko-fi&logoColor=white)](https://ko-fi.com/711it)
+[![PayPal](https://img.shields.io/badge/PayPal-tip-00457C?logo=paypal&logoColor=white)](https://paypal.me/711IT)
+
 A complete Python server for HIKMicro/Hikvision USB thermal cameras (tested with HIK Camera `2bdf:0102`).
 Runs in a Proxmox LXC container (Ubuntu 22.04), but works on any Linux system with USB access to the camera.
 
@@ -237,6 +240,13 @@ These variables can be adjusted at the top of `hikvision_thermal.py`:
 - The camera cannot be opened by two processes simultaneously. The service must be stopped before using other tools (v4l2-ctl, cheese, etc.).
 - In an **unprivileged** LXC container, device permissions cannot be set from inside - must be done from the Proxmox host (`chmod 666 /dev/video0`).
 - The metadata offsets were determined through reverse engineering and are confirmed for `2bdf:0102`. Other Hikvision models may differ.
+
+## Support
+
+This project is free and open-source. If it's useful to you, a small tip keeps it going:
+
+- ☕ **Ko-fi:** https://ko-fi.com/711it
+- 💸 **PayPal:** https://paypal.me/711IT
 
 ## Disclaimer
 
