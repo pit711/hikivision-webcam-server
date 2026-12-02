@@ -3,14 +3,14 @@
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-support-ff5e5b?logo=ko-fi&logoColor=white)](https://ko-fi.com/711it)
 [![PayPal](https://img.shields.io/badge/PayPal-tip-00457C?logo=paypal&logoColor=white)](https://paypal.me/711IT)
 
-A complete Python server for HIKMicro/Hikvision USB thermal cameras (tested with HIK Camera `2bdf:0102`).
+Python server for HIKMicro/Hikvision USB thermal cameras (tested with HIK Camera `2bdf:0102`).
 Runs in a Proxmox LXC container (Ubuntu 22.04), but works on any Linux system with USB access to the camera.
 
 ## Features
 
 - **MJPEG live stream** over HTTP (port 8890)
 - **8 color palettes**: Ironbow, Rainbow, White Hot, Black Hot, Lava, Arctic, Fusion, Viridis
-- **Real temperature values** from camera metadata (no guessing, no external calibration needed)
+- **Real temperature values** from camera metadata (no external calibration needed)
 - **Hotspot/Coldspot markers** with temperature display in the image
 - **OSD bar** (MIN/CENTER/MAX temperature)
 - **Calibration Auto/Manual** with Level & Span (like the Hikvision app)
@@ -23,14 +23,6 @@ Runs in a Proxmox LXC container (Ubuntu 22.04), but works on any Linux system wi
 - **Snapshot download** (browser) and **server-side saving**
 - **Hourly MP4 recording** with ffmpeg (h264)
 - **Web UI** in a 3-column layout (no external dependencies, pure HTML/JS)
-
-## Screenshots
-
-The web UI provides a full thermal camera control interface directly in the browser:
-
-![Web UI](https://raw.githubusercontent.com/pit711/hikivision/main/screenshot.png)
-
-*(Add a screenshot.png to the repo to display it here)*
 
 ## Requirements
 
@@ -159,7 +151,7 @@ systemctl daemon-reload
 systemctl enable --now hikvision-thermal
 ```
 
-## Camera Frame Structure (Technical Background)
+## Camera Frame Structure
 
 The UVC device delivers a YUYV frame of 256x344 pixels containing **three regions**:
 
@@ -243,7 +235,7 @@ These variables can be adjusted at the top of `hikvision_thermal.py`:
 
 ## Support
 
-This project is free and open-source. If it's useful to you, a small tip keeps it going:
+This project is free and open-source. Tips:
 
 - ☕ **Ko-fi:** https://ko-fi.com/711it
 - 💸 **PayPal:** https://paypal.me/711IT
