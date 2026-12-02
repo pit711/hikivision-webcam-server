@@ -237,8 +237,8 @@ These variables can be adjusted at the top of `hikvision_thermal.py`:
 
 This project is free and open-source. Tips:
 
-- ☕ **Ko-fi:** https://ko-fi.com/711it
-- 💸 **PayPal:** https://paypal.me/711IT
+- **Ko-fi:** https://ko-fi.com/711it
+- **PayPal:** https://paypal.me/711IT
 
 ## Disclaimer
 
